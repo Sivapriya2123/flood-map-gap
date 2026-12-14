@@ -1,0 +1,7 @@
+model,subset,best_params,n,rmse_log,mae_log,r2_log,median_abs_err_usd
+poly_ridge,val,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 0.1}",1079,1.6268084128680242,1.271631025283849,0.09497056833776951,13820.286141917006
+poly_ridge,test,"{'polynomialfeatures__degree': 1, 'ridge__alpha': 0.1}",1957,1.75000916349043,1.3892645281255809,0.16218257235091538,28042.330773771344
+random_forest,val,"{'randomforestregressor__max_depth': None, 'randomforestregressor__min_samples_leaf': 20}",1079,1.6253470054188162,1.2603449940448244,0.09659586443402202,11257.83620520093
+random_forest,test,"{'randomforestregressor__max_depth': None, 'randomforestregressor__min_samples_leaf': 20}",1957,1.747736553968034,1.3864848343701788,0.1643571844501035,22136.87043807936
+grad_boost,val,"{'learning_rate': 0.03, 'max_depth': 4, 'max_iter': 300}",1079,1.6197021379543446,1.262416119001357,0.10286005428037226,11616.190301168974
+grad_boost,test,"{'learning_rate': 0.03, 'max_depth': 4, 'max_iter': 300}",1957,1.7718770337091108,1.4036805193704107,0.1411132508234465,21691.10516608152

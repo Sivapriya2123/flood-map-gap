@@ -1,0 +1,16 @@
+model,subset,roc_auc,pr_auc,f1,precision,recall,recall_at_top10pct,best_params
+logreg,val,0.898,0.186,0.253,0.217,0.304,0.659,{'logisticregression__C': 10}
+logreg,test,0.923,0.303,0.309,0.237,0.445,0.758,{'logisticregression__C': 10}
+logreg,helene,0.916,0.585,0.515,0.418,0.672,0.628,{'logisticregression__C': 10}
+random_forest,val,0.907,0.187,0.256,0.204,0.344,0.679,"{'randomforestclassifier__max_depth': None, 'randomforestclassifier__min_samples_leaf': 5}"
+random_forest,test,0.931,0.317,0.334,0.254,0.485,0.776,"{'randomforestclassifier__max_depth': None, 'randomforestclassifier__min_samples_leaf': 5}"
+random_forest,helene,0.924,0.579,0.54,0.439,0.699,0.637,"{'randomforestclassifier__max_depth': None, 'randomforestclassifier__min_samples_leaf': 5}"
+grad_boost,val,0.913,0.182,0.251,0.212,0.309,0.697,"{'learning_rate': 0.1, 'max_depth': 4, 'max_iter': 300}"
+grad_boost,test,0.934,0.312,0.335,0.266,0.452,0.774,"{'learning_rate': 0.1, 'max_depth': 4, 'max_iter': 300}"
+grad_boost,helene,0.925,0.584,0.549,0.465,0.67,0.623,"{'learning_rate': 0.1, 'max_depth': 4, 'max_iter': 300}"
+mlp,val,0.905,0.188,0.255,0.213,0.317,0.675,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"
+mlp,test,0.927,0.316,0.33,0.26,0.454,0.768,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"
+mlp,helene,0.913,0.576,0.516,0.41,0.693,0.61,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"
+lstm,val,0.907,0.191,0.253,0.212,0.313,0.68,"{'hidden': 64, 'lr': 0.001, 'dropout': 0.2}"
+lstm,test,0.929,0.322,0.339,0.271,0.453,0.768,"{'hidden': 64, 'lr': 0.001, 'dropout': 0.2}"
+lstm,helene,0.915,0.59,0.53,0.427,0.701,0.621,"{'hidden': 64, 'lr': 0.001, 'dropout': 0.2}"

@@ -1,0 +1,11 @@
+model,subset,rmse_log,mae_log,r2_log,median_abs_err_usd,best_params
+poly_ridge,val,1.201,0.958,0.023,7019.646,"{'polynomialfeatures__degree': 2, 'ridge__alpha': 100}"
+poly_ridge,test,1.388,1.097,-0.113,11155.527,"{'polynomialfeatures__degree': 2, 'ridge__alpha': 100}"
+random_forest,val,1.191,0.955,0.039,6376.978,"{'randomforestregressor__max_depth': 12, 'randomforestregressor__min_samples_leaf': 20}"
+random_forest,test,1.341,1.085,-0.04,10885.249,"{'randomforestregressor__max_depth': 12, 'randomforestregressor__min_samples_leaf': 20}"
+grad_boost,val,1.187,0.953,0.045,6555.339,"{'learning_rate': 0.03, 'max_depth': 4, 'max_iter': 300}"
+grad_boost,test,1.339,1.085,-0.036,11033.764,"{'learning_rate': 0.03, 'max_depth': 4, 'max_iter': 300}"
+mlp,val,1.182,0.945,0.054,6568.927,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"
+mlp,test,1.328,1.07,-0.02,10343.545,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"
+lstm,val,1.186,0.949,0.047,6554.317,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"
+lstm,test,1.33,1.072,-0.023,10688.958,"{'hidden': 128, 'lr': 0.001, 'dropout': 0.2}"

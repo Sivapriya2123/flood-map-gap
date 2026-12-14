@@ -1,0 +1,11 @@
+model,month,flooded_zips,warned_pct,flooded_fema_low_zips,warned_pct_fema_low,false_alarm_zips
+logreg,2024-09,496,74.4,48,72.9,511
+logreg,2024-10,55,1.8,7,0.0,5
+random_forest,2024-09,496,76.2,48,72.9,461
+random_forest,2024-10,55,12.7,7,14.3,30
+grad_boost,2024-09,496,72.6,48,68.8,383
+grad_boost,2024-10,55,16.4,7,14.3,42
+mlp,2024-09,496,76.6,48,79.2,539
+mlp,2024-10,55,3.6,7,0.0,10
+lstm,2024-09,496,76.8,48,81.2,499
+lstm,2024-10,55,9.1,7,0.0,20
